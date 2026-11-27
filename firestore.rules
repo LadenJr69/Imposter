@@ -1,0 +1,464 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Reusable Zero-Trust Primitives ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isAdmin() {
+      return isSignedIn() && (
+        ('email' in request.auth.token &&
+         request.auth.token.email == 'soundlesstricks07@gmail.com' &&
+         'email_verified' in request.auth.token &&
+         request.auth.token.email_verified == true) ||
+        exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    function isValidStringList(items, maxLen) {
+      return items is list &&
+             items.size() <= maxLen &&
+             (items.size() == 0 || (items[0] is string && items[0].size() <= 128));
+    }
+
+    function isOptionalBoundedString(data, key, maxLen) {
+      return !(key in data) || data[key] == null || (data[key] is string && data[key].size() <= maxLen);
+    }
+
+    // --- Entity Validation Helpers ---
+
+    function isValidRoom(data) {
+      return data.roomCode is string && data.roomCode.size() == 6 &&
+             data.roomName is string && data.roomName.size() >= 1 && data.roomName.size() <= 40 &&
+             data.hostUid is string && data.hostUid.size() >= 1 && data.hostUid.size() <= 128 &&
+             data.status in ['lobby', 'reveal', 'clues', 'discussion', 'voting', 'vote_results', 'imposter_guess', 'round_results', 'finished'] &&
+             data.currentRound is int && data.currentRound >= 0 && data.currentRound <= 100 &&
+             data.totalRounds in [3, 5, 7, 10] &&
+             data.maxPlayers is int && data.maxPlayers >= 3 && data.maxPlayers <= 10 &&
+             data.imposterCount is int && data.imposterCount >= 1 && data.imposterCount <= 3 &&
+             data.difficulty in ['Mixed', 'Easy', 'Medium', 'Hard'] &&
+             data.region in ['All', 'Bangladesh', 'International'] &&
+             isValidStringList(data.selectedTopics, 50) &&
+             data.clueTimerSeconds in [30, 45, 60] &&
+             data.discussionTimerEnabled is bool &&
+             data.discussionTimerSeconds is int && data.discussionTimerSeconds >= 15 && data.discussionTimerSeconds <= 600 &&
+             data.votingTimerEnabled is bool &&
+             data.votingTimerSeconds is int && data.votingTimerSeconds >= 15 && data.votingTimerSeconds <= 300 &&
+             data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 10 &&
+             data.memberUids[0] is string && data.memberUids[0].size() <= 128 &&
+             isValidStringList(data.turnOrder, 10) &&
+             data.currentTurnIndex is int && data.currentTurnIndex >= 0 && data.currentTurnIndex <= 10 &&
+             data.revoteCount is int && data.revoteCount >= 0 && data.revoteCount <= 2 &&
+             isValidStringList(data.eligibleCandidateUids, 10) &&
+             isValidStringList(data.usedPairIds, 100) &&
+             data.playerWordHash is string && data.playerWordHash.size() <= 128 &&
+             data.voteTally is map && data.voteTally.size() <= 10 &&
+             isValidStringList(data.revealedImposterUids, 3) &&
+             isOptionalBoundedString(data, 'votedOutUid', 128) &&
+             isOptionalBoundedString(data, 'imposterFinalGuess', 120) &&
+             isOptionalBoundedString(data, 'revealedPlayerWord', 120) &&
+             isOptionalBoundedString(data, 'revealedImposterWord', 120) &&
+             isOptionalBoundedString(data, 'revealedPairId', 64) &&
+             isOptionalBoundedString(data, 'revealedTopic', 120) &&
+             (!('roundWinner' in data) || data.roundWinner == null || data.roundWinner in ['citizens', 'imposter']) &&
+             (!('imposterGuessCorrect' in data) || data.imposterGuessCorrect == null || data.imposterGuessCorrect is bool) &&
+             (!('revealedRegion' in data) || data.revealedRegion == null || data.revealedRegion in ['Bangladesh', 'International']) &&
+             (!('revealedDifficulty' in data) || data.revealedDifficulty == null || data.revealedDifficulty in ['Easy', 'Medium', 'Hard']) &&
+             isValidTimestamp(data.phaseStartedAt) &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidPlayer(data) {
+      return data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 &&
+             data.roomCode is string && data.roomCode.size() == 6 &&
+             data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 10 &&
+             data.memberUids[0] is string && data.memberUids[0].size() <= 128 &&
+             data.displayName is string && data.displayName.size() >= 1 && data.displayName.size() <= 30 &&
+             data.avatarId is int && data.avatarId >= 0 && data.avatarId <= 9 &&
+             data.score is int && data.score >= 0 && data.score <= 10000 &&
+             data.roundsWon is int && data.roundsWon >= 0 && data.roundsWon <= 1000 &&
+             data.connected is bool &&
+             data.host is bool &&
+             data.wordRevealed is bool &&
+             data.clueCompleted is bool &&
+             data.hasVoted is bool &&
+             isValidTimestamp(data.joinedAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidSecret(data) {
+      return data.uid is string && data.uid.size() >= 1 && data.uid.size() <= 128 &&
+             data.roomCode is string && data.roomCode.size() == 6 &&
+             data.round is int && data.round >= 1 && data.round <= 100 &&
+             data.assignedWord is string && data.assignedWord.size() >= 1 && data.assignedWord.size() <= 120 &&
+             data.role in ['citizen', 'imposter'] &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidRoundMeta(data) {
+      return data.roomCode is string && data.roomCode.size() == 6 &&
+             data.hostUid is string && data.hostUid.size() >= 1 && data.hostUid.size() <= 128 &&
+             data.round is int && data.round >= 1 && data.round <= 100 &&
+             data.pairId is string && data.pairId.size() >= 1 && data.pairId.size() <= 64 &&
+             data.topic is string && data.topic.size() >= 1 && data.topic.size() <= 120 &&
+             data.region in ['Bangladesh', 'International'] &&
+             data.difficulty in ['Easy', 'Medium', 'Hard'] &&
+             data.playerWord is string && data.playerWord.size() >= 1 && data.playerWord.size() <= 120 &&
+             data.imposterWord is string && data.imposterWord.size() >= 1 && data.imposterWord.size() <= 120 &&
+             data.imposterUids is list && data.imposterUids.size() >= 1 && data.imposterUids.size() <= 3 &&
+             data.imposterUids[0] is string && data.imposterUids[0].size() <= 128 &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidVote(data) {
+      return data.roomCode is string && data.roomCode.size() == 6 &&
+             data.hostUid is string && data.hostUid.size() >= 1 && data.hostUid.size() <= 128 &&
+             data.memberUids is list && data.memberUids.size() >= 1 && data.memberUids.size() <= 10 &&
+             data.memberUids[0] is string && data.memberUids[0].size() <= 128 &&
+             data.voterUid is string && data.voterUid.size() >= 1 && data.voterUid.size() <= 128 &&
+             data.targetUid is string && data.targetUid.size() >= 1 && data.targetUid.size() <= 128 &&
+             data.voterUid != data.targetUid &&
+             data.round is int && data.round >= 1 && data.round <= 100 &&
+             data.revote is int && data.revote >= 0 && data.revote <= 1 &&
+             data.revealed is bool &&
+             isValidTimestamp(data.createdAt);
+    }
+
+    function isValidWordPair(data) {
+      return data.pairId is string && data.pairId.size() >= 1 && data.pairId.size() <= 64 &&
+             data.region in ['Bangladesh', 'International'] &&
+             data.topic is string && data.topic.size() >= 1 && data.topic.size() <= 100 &&
+             data.playerWord is string && data.playerWord.size() >= 1 && data.playerWord.size() <= 120 &&
+             data.imposterWord is string && data.imposterWord.size() >= 1 && data.imposterWord.size() <= 120 &&
+             data.difficulty in ['Easy', 'Medium', 'Hard'] &&
+             data.createdBy is string && data.createdBy.size() >= 1 && data.createdBy.size() <= 128 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    // --- Collection: /admins/{uid} ---
+    match /admins/{uid} {
+      allow get: if isSignedIn() && isValidId(uid) && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    // --- Collection: /word_pairs/{pairId} ---
+    match /word_pairs/{pairId} {
+      allow get, list: if isAdmin();
+      allow create: if isAdmin() &&
+                       isValidId(pairId) &&
+                       incoming().pairId == pairId &&
+                       incoming().createdBy == request.auth.uid &&
+                       incoming().keys().hasAll(['pairId', 'region', 'topic', 'playerWord', 'imposterWord', 'difficulty', 'createdBy', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['pairId', 'region', 'topic', 'playerWord', 'imposterWord', 'difficulty', 'createdBy', 'createdAt', 'updatedAt']) &&
+                       isValidWordPair(incoming());
+      allow update: if isAdmin() &&
+                       isValidId(pairId) &&
+                       isValidWordPair(incoming()) &&
+                       incoming().pairId == existing().pairId &&
+                       incoming().createdBy == existing().createdBy &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['region', 'topic', 'playerWord', 'imposterWord', 'difficulty', 'updatedAt']);
+      allow delete: if isAdmin() && isValidId(pairId);
+    }
+
+    // --- Collection: /rooms/{roomCode} ---
+    match /rooms/{roomCode} {
+      allow get: if isSignedIn() && isValidId(roomCode);
+      allow list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+
+      allow create: if isSignedIn() &&
+                       isValidId(roomCode) &&
+                       incoming().roomCode == roomCode &&
+                       incoming().hostUid == request.auth.uid &&
+                       incoming().status == 'lobby' &&
+                       incoming().memberUids.size() == 1 &&
+                       incoming().memberUids[0] == request.auth.uid &&
+                       incoming().keys().hasAll([
+                         'roomCode', 'roomName', 'hostUid', 'status', 'currentRound', 'totalRounds',
+                         'maxPlayers', 'imposterCount', 'difficulty', 'region', 'selectedTopics',
+                         'clueTimerSeconds', 'discussionTimerEnabled', 'discussionTimerSeconds',
+                         'votingTimerEnabled', 'votingTimerSeconds', 'memberUids', 'turnOrder',
+                         'currentTurnIndex', 'revoteCount', 'eligibleCandidateUids', 'usedPairIds',
+                         'playerWordHash', 'voteTally', 'revealedImposterUids',
+                         'phaseStartedAt', 'createdAt', 'updatedAt'
+                       ]) &&
+                       incoming().keys().hasOnly([
+                         'roomCode', 'roomName', 'hostUid', 'status', 'currentRound', 'totalRounds',
+                         'maxPlayers', 'imposterCount', 'difficulty', 'region', 'selectedTopics',
+                         'clueTimerSeconds', 'discussionTimerEnabled', 'discussionTimerSeconds',
+                         'votingTimerEnabled', 'votingTimerSeconds', 'memberUids', 'turnOrder',
+                         'currentTurnIndex', 'revoteCount', 'eligibleCandidateUids', 'usedPairIds',
+                         'playerWordHash', 'voteTally', 'revealedImposterUids',
+                         'phaseStartedAt', 'createdAt', 'updatedAt'
+                       ]) &&
+                       isValidRoom(incoming());
+
+      allow update: if isSignedIn() &&
+                       isValidId(roomCode) &&
+                       isValidRoom(incoming()) &&
+                       incoming().roomCode == existing().roomCode &&
+                       incoming().hostUid == existing().hostUid &&
+                       incoming().createdAt == existing().createdAt && (
+                         // Action: New member joins while room is in lobby and not full
+                         (
+                           existing().status == 'lobby' &&
+                           !(request.auth.uid in existing().memberUids) &&
+                           request.auth.uid in incoming().memberUids &&
+                           incoming().memberUids.size() == existing().memberUids.size() + 1 &&
+                           incoming().memberUids.hasAll(existing().memberUids) &&
+                           incoming().memberUids.size() <= existing().maxPlayers &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['memberUids', 'updatedAt'])
+                         ) ||
+                         // Action: Host manages settings, phases, turns, vote tallies, or resets finished match to lobby/reveal
+                         (
+                           existing().hostUid == request.auth.uid &&
+                           (existing().status != 'finished' || incoming().status in ['lobby', 'reveal']) &&
+                           incoming().diff(existing()).affectedKeys().hasOnly([
+                             'status', 'currentRound', 'totalRounds', 'maxPlayers', 'imposterCount',
+                             'difficulty', 'region', 'selectedTopics', 'clueTimerSeconds',
+                             'discussionTimerEnabled', 'discussionTimerSeconds', 'votingTimerEnabled',
+                             'votingTimerSeconds', 'memberUids', 'turnOrder', 'currentTurnIndex',
+                             'revoteCount', 'eligibleCandidateUids', 'usedPairIds', 'playerWordHash',
+                             'votedOutUid', 'voteTally', 'roundWinner', 'imposterFinalGuess',
+                             'imposterGuessCorrect', 'revealedPlayerWord', 'revealedImposterWord',
+                             'revealedPairId', 'revealedTopic', 'revealedRegion', 'revealedDifficulty',
+                             'revealedImposterUids', 'phaseStartedAt', 'updatedAt'
+                           ])
+                         ) ||
+                         // Action: Current speaker advances clue turn during clues phase
+                         (
+                           request.auth.uid in existing().memberUids &&
+                           existing().status == 'clues' &&
+                           existing().currentTurnIndex < existing().turnOrder.size() &&
+                           existing().turnOrder[existing().currentTurnIndex] == request.auth.uid &&
+                           incoming().currentTurnIndex == existing().currentTurnIndex + 1 &&
+                           incoming().status in ['clues', 'discussion'] &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['currentTurnIndex', 'status', 'phaseStartedAt', 'updatedAt'])
+                         ) ||
+                         // Action: Caught imposter submits final guess during imposter_guess phase
+                         (
+                           request.auth.uid in existing().memberUids &&
+                           existing().status == 'imposter_guess' &&
+                           existing().votedOutUid == request.auth.uid &&
+                           incoming().diff(existing()).affectedKeys().hasOnly(['imposterFinalGuess', 'imposterGuessCorrect', 'updatedAt'])
+                         ) ||
+                         isAdmin()
+                       );
+
+      allow delete: if false;
+
+      // --- Subcollection: /rooms/{roomCode}/players/{playerUid} ---
+      match /players/{playerUid} {
+        allow get: if isSignedIn() &&
+                      isValidId(roomCode) &&
+                      isValidId(playerUid) &&
+                      (request.auth.uid == playerUid || request.auth.uid in existing().memberUids);
+        allow list: if isSignedIn() && request.auth.uid in resource.data.memberUids;
+
+        allow create: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(playerUid) &&
+                         request.auth.uid == playerUid &&
+                         incoming().uid == playerUid &&
+                         incoming().roomCode == roomCode &&
+                         incoming().score == 0 &&
+                         incoming().roundsWon == 0 &&
+                         incoming().keys().hasAll([
+                           'uid', 'roomCode', 'memberUids', 'displayName', 'avatarId', 'score',
+                           'roundsWon', 'connected', 'host', 'wordRevealed', 'clueCompleted',
+                           'hasVoted', 'joinedAt', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'uid', 'roomCode', 'memberUids', 'displayName', 'avatarId', 'score',
+                           'roundsWon', 'connected', 'host', 'wordRevealed', 'clueCompleted',
+                           'hasVoted', 'joinedAt', 'updatedAt'
+                         ]) &&
+                         isValidPlayer(incoming()) &&
+                         (
+                           getAfter(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid
+                             ? incoming().host == true
+                             : (
+                                 incoming().host == false &&
+                                 getAfter(/databases/$(database)/documents/rooms/$(roomCode)).data.status == 'lobby' &&
+                                 request.auth.uid in getAfter(/databases/$(database)/documents/rooms/$(roomCode)).data.memberUids
+                               )
+                         );
+
+        allow update: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(playerUid) &&
+                         isValidPlayer(incoming()) &&
+                         incoming().uid == existing().uid &&
+                         incoming().roomCode == existing().roomCode &&
+                         incoming().joinedAt == existing().joinedAt &&
+                         incoming().host == existing().host && (
+                           // Action: Self profile, connection, or turn readiness flags
+                           (
+                             request.auth.uid == playerUid &&
+                             incoming().score == existing().score &&
+                             incoming().roundsWon == existing().roundsWon &&
+                             incoming().diff(existing()).affectedKeys().hasOnly([
+                               'connected', 'displayName', 'avatarId', 'wordRevealed', 'clueCompleted', 'hasVoted', 'updatedAt'
+                             ])
+                           ) ||
+                           // Action: Host syncs memberUids, resets round flags, or awards round points
+                           (
+                             get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid &&
+                             incoming().diff(existing()).affectedKeys().hasOnly([
+                               'memberUids', 'score', 'roundsWon', 'wordRevealed', 'clueCompleted', 'hasVoted', 'updatedAt'
+                             ])
+                           ) ||
+                           isAdmin()
+                         );
+
+        allow delete: if false;
+      }
+
+      // --- Subcollection: /rooms/{roomCode}/secrets/{playerUid} ---
+      match /secrets/{playerUid} {
+        allow get: if isSignedIn() &&
+                      isValidId(roomCode) &&
+                      isValidId(playerUid) &&
+                      request.auth.uid == playerUid &&
+                      existing().uid == request.auth.uid;
+        allow list: if false;
+
+        allow create: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(playerUid) &&
+                         incoming().uid == playerUid &&
+                         incoming().roomCode == roomCode &&
+                         incoming().keys().hasAll(['uid', 'roomCode', 'round', 'assignedWord', 'role', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['uid', 'roomCode', 'round', 'assignedWord', 'role', 'updatedAt']) &&
+                         isValidSecret(incoming()) &&
+                         get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid;
+
+        allow update: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(playerUid) &&
+                         isValidSecret(incoming()) &&
+                         incoming().uid == existing().uid &&
+                         incoming().roomCode == existing().roomCode &&
+                         get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['round', 'assignedWord', 'role', 'updatedAt']);
+
+        allow delete: if false;
+      }
+
+      // --- Subcollection: /rooms/{roomCode}/round_meta/{metaId} ---
+      match /round_meta/{metaId} {
+        allow get: if isSignedIn() &&
+                      isValidId(roomCode) &&
+                      metaId == 'current' &&
+                      existing().hostUid == request.auth.uid;
+        allow list: if false;
+
+        allow create: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         metaId == 'current' &&
+                         incoming().roomCode == roomCode &&
+                         incoming().hostUid == request.auth.uid &&
+                         incoming().keys().hasAll([
+                           'roomCode', 'hostUid', 'round', 'pairId', 'topic', 'region',
+                           'difficulty', 'playerWord', 'imposterWord', 'imposterUids', 'updatedAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'roomCode', 'hostUid', 'round', 'pairId', 'topic', 'region',
+                           'difficulty', 'playerWord', 'imposterWord', 'imposterUids', 'updatedAt'
+                         ]) &&
+                         isValidRoundMeta(incoming()) &&
+                         get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid;
+
+        allow update: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         metaId == 'current' &&
+                         existing().hostUid == request.auth.uid &&
+                         incoming().hostUid == existing().hostUid &&
+                         incoming().roomCode == existing().roomCode &&
+                         isValidRoundMeta(incoming()) &&
+                         get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid == request.auth.uid &&
+                         incoming().diff(existing()).affectedKeys().hasOnly([
+                           'round', 'pairId', 'topic', 'region', 'difficulty',
+                           'playerWord', 'imposterWord', 'imposterUids', 'updatedAt'
+                         ]);
+
+        allow delete: if false;
+      }
+
+      // --- Subcollection: /rooms/{roomCode}/votes/{voteId} ---
+      match /votes/{voteId} {
+        allow get: if isSignedIn() &&
+                      isValidId(roomCode) &&
+                      isValidId(voteId) &&
+                      request.auth.uid in existing().memberUids &&
+                      (existing().hostUid == request.auth.uid || existing().voterUid == request.auth.uid || existing().revealed == true);
+        allow list: if isSignedIn() &&
+                       request.auth.uid in resource.data.memberUids &&
+                       (resource.data.hostUid == request.auth.uid || resource.data.revealed == true);
+
+        allow create: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(voteId) &&
+                         incoming().roomCode == roomCode &&
+                         incoming().voterUid == request.auth.uid &&
+                         incoming().revealed == false &&
+                         voteId == (string(incoming().round) + '_' + string(incoming().revote) + '_' + request.auth.uid) &&
+                         incoming().keys().hasAll([
+                           'roomCode', 'hostUid', 'memberUids', 'voterUid', 'targetUid',
+                           'round', 'revote', 'revealed', 'createdAt'
+                         ]) &&
+                         incoming().keys().hasOnly([
+                           'roomCode', 'hostUid', 'memberUids', 'voterUid', 'targetUid',
+                           'round', 'revote', 'revealed', 'createdAt'
+                         ]) &&
+                         isValidVote(incoming()) &&
+                         request.auth.uid in get(/databases/$(database)/documents/rooms/$(roomCode)).data.memberUids &&
+                         get(/databases/$(database)/documents/rooms/$(roomCode)).data.status == 'voting' &&
+                         incoming().hostUid == get(/databases/$(database)/documents/rooms/$(roomCode)).data.hostUid &&
+                         incoming().targetUid in get(/databases/$(database)/documents/rooms/$(roomCode)).data.eligibleCandidateUids;
+
+        allow update: if isSignedIn() &&
+                         isValidId(roomCode) &&
+                         isValidId(voteId) &&
+                         isValidVote(incoming()) &&
+                         existing().hostUid == request.auth.uid &&
+                         existing().revealed == false &&
+                         incoming().revealed == true &&
+                         incoming().roomCode == existing().roomCode &&
+                         incoming().hostUid == existing().hostUid &&
+                         incoming().voterUid == existing().voterUid &&
+                         incoming().targetUid == existing().targetUid &&
+                         incoming().round == existing().round &&
+                         incoming().revote == existing().revote &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['revealed']);
+
+        allow delete: if false;
+      }
+    }
+  }
+}

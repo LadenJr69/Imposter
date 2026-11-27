@@ -1,0 +1,237 @@
+{
+  "entities": {
+    "OnlineRoom": {
+      "title": "OnlineRoom",
+      "description": "Public and active state of an online DESH CHINI multiplayer room. Never contains plain secret words during active gameplay.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string", "description": "6-character alphanumeric room invite code" },
+        "roomName": { "type": "string", "description": "Display name of the game room" },
+        "hostUid": { "type": "string", "description": "Firebase Auth UID of the room host" },
+        "status": {
+          "type": "string",
+          "enum": ["lobby", "reveal", "clues", "discussion", "voting", "vote_results", "imposter_guess", "round_results", "finished"]
+        },
+        "currentRound": { "type": "integer" },
+        "totalRounds": { "type": "integer", "enum": [3, 5, 7, 10] },
+        "maxPlayers": { "type": "integer" },
+        "imposterCount": { "type": "integer" },
+        "difficulty": { "type": "string", "enum": ["Mixed", "Easy", "Medium", "Hard"] },
+        "region": { "type": "string", "enum": ["All", "Bangladesh", "International"] },
+        "selectedTopics": { "type": "array" },
+        "clueTimerSeconds": { "type": "integer", "enum": [30, 45, 60] },
+        "discussionTimerEnabled": { "type": "boolean" },
+        "discussionTimerSeconds": { "type": "integer" },
+        "votingTimerEnabled": { "type": "boolean" },
+        "votingTimerSeconds": { "type": "integer" },
+        "memberUids": { "type": "array", "description": "Bounded list (max 10) of player UIDs currently in room" },
+        "turnOrder": { "type": "array" },
+        "currentTurnIndex": { "type": "integer" },
+        "revoteCount": { "type": "integer" },
+        "eligibleCandidateUids": { "type": "array" },
+        "usedPairIds": { "type": "array" },
+        "playerWordHash": { "type": "string", "description": "SHA-256 hash of normalized player word for imposter final guess verification" },
+        "votedOutUid": { "type": "string" },
+        "voteTally": { "type": "object" },
+        "roundWinner": { "type": "string", "enum": ["citizens", "imposter"] },
+        "imposterFinalGuess": { "type": "string" },
+        "imposterGuessCorrect": { "type": "boolean" },
+        "revealedPlayerWord": { "type": "string" },
+        "revealedImposterWord": { "type": "string" },
+        "revealedPairId": { "type": "string" },
+        "revealedTopic": { "type": "string" },
+        "revealedRegion": { "type": "string", "enum": ["Bangladesh", "International"] },
+        "revealedDifficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+        "revealedImposterUids": { "type": "array" },
+        "phaseStartedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": [
+        "roomCode",
+        "roomName",
+        "hostUid",
+        "status",
+        "currentRound",
+        "totalRounds",
+        "maxPlayers",
+        "imposterCount",
+        "difficulty",
+        "region",
+        "selectedTopics",
+        "clueTimerSeconds",
+        "discussionTimerEnabled",
+        "discussionTimerSeconds",
+        "votingTimerEnabled",
+        "votingTimerSeconds",
+        "memberUids",
+        "turnOrder",
+        "currentTurnIndex",
+        "revoteCount",
+        "eligibleCandidateUids",
+        "usedPairIds",
+        "playerWordHash",
+        "voteTally",
+        "revealedImposterUids",
+        "phaseStartedAt",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "OnlinePlayer": {
+      "title": "OnlinePlayer",
+      "description": "Player membership, avatar, score, and turn status inside a multiplayer room.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "roomCode": { "type": "string" },
+        "memberUids": { "type": "array", "description": "Denormalized room member UIDs for flat list rule evaluation" },
+        "displayName": { "type": "string" },
+        "avatarId": { "type": "integer" },
+        "score": { "type": "integer" },
+        "roundsWon": { "type": "integer" },
+        "connected": { "type": "boolean" },
+        "host": { "type": "boolean" },
+        "wordRevealed": { "type": "boolean" },
+        "clueCompleted": { "type": "boolean" },
+        "hasVoted": { "type": "boolean" },
+        "joinedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": [
+        "uid",
+        "roomCode",
+        "memberUids",
+        "displayName",
+        "avatarId",
+        "score",
+        "roundsWon",
+        "connected",
+        "host",
+        "wordRevealed",
+        "clueCompleted",
+        "hasVoted",
+        "joinedAt",
+        "updatedAt"
+      ]
+    },
+    "PlayerSecret": {
+      "title": "PlayerSecret",
+      "description": "Strictly isolated per-player secret word and role assignment for the current round.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "roomCode": { "type": "string" },
+        "round": { "type": "integer" },
+        "assignedWord": { "type": "string" },
+        "role": { "type": "string", "enum": ["citizen", "imposter"] },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["uid", "roomCode", "round", "assignedWord", "role", "updatedAt"]
+    },
+    "RoundMeta": {
+      "title": "RoundMeta",
+      "description": "Host-only round resolution metadata containing plain words and imposter UIDs until round resolution.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "round": { "type": "integer" },
+        "pairId": { "type": "string" },
+        "topic": { "type": "string" },
+        "region": { "type": "string", "enum": ["Bangladesh", "International"] },
+        "difficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+        "playerWord": { "type": "string" },
+        "imposterWord": { "type": "string" },
+        "imposterUids": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": [
+        "roomCode",
+        "hostUid",
+        "round",
+        "pairId",
+        "topic",
+        "region",
+        "difficulty",
+        "playerWord",
+        "imposterWord",
+        "imposterUids",
+        "updatedAt"
+      ]
+    },
+    "VoteRecord": {
+      "title": "VoteRecord",
+      "description": "Individual secret ballot submitted by a room member during voting.",
+      "type": "object",
+      "properties": {
+        "roomCode": { "type": "string" },
+        "hostUid": { "type": "string" },
+        "memberUids": { "type": "array" },
+        "voterUid": { "type": "string" },
+        "targetUid": { "type": "string" },
+        "round": { "type": "integer" },
+        "revote": { "type": "integer" },
+        "revealed": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["roomCode", "hostUid", "memberUids", "voterUid", "targetUid", "round", "revote", "revealed", "createdAt"]
+    },
+    "OnlineWordPair": {
+      "title": "OnlineWordPair",
+      "description": "Admin-managed cloud word pair synchronized alongside the bundled 500-pair database.",
+      "type": "object",
+      "properties": {
+        "pairId": { "type": "string" },
+        "region": { "type": "string", "enum": ["Bangladesh", "International"] },
+        "topic": { "type": "string" },
+        "playerWord": { "type": "string" },
+        "imposterWord": { "type": "string" },
+        "difficulty": { "type": "string", "enum": ["Easy", "Medium", "Hard"] },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Submitted via FieldValue.serverTimestamp()" }
+      },
+      "required": ["pairId", "region", "topic", "playerWord", "imposterWord", "difficulty", "createdBy", "createdAt", "updatedAt"]
+    },
+    "AdminMarker": {
+      "title": "AdminMarker",
+      "description": "Server-provisioned admin allowlist document keyed by user UID.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  },
+  "firestore": {
+    "/rooms/{roomCode}": {
+      "schema": { "$ref": "#/entities/OnlineRoom" },
+      "description": "Public room lobby, settings, turn order, and post-round revealed summary."
+    },
+    "/rooms/{roomCode}/players/{playerUid}": {
+      "schema": { "$ref": "#/entities/OnlinePlayer" },
+      "description": "Room player profiles, scores, and connection/phase readiness flags."
+    },
+    "/rooms/{roomCode}/secrets/{playerUid}": {
+      "schema": { "$ref": "#/entities/PlayerSecret" },
+      "description": "Strictly private per-player word and role assignment."
+    },
+    "/rooms/{roomCode}/round_meta/{metaId}": {
+      "schema": { "$ref": "#/entities/RoundMeta" },
+      "description": "Host-only round metadata storing plain secret words and imposter UIDs until round resolution."
+    },
+    "/rooms/{roomCode}/votes/{voteId}": {
+      "schema": { "$ref": "#/entities/VoteRecord" },
+      "description": "Secret ballots keyed by {round}_{revote}_{voterUid}."
+    },
+    "/word_pairs/{pairId}": {
+      "schema": { "$ref": "#/entities/OnlineWordPair" },
+      "description": "Admin-managed cloud word pairs."
+    },
+    "/admins/{uid}": {
+      "schema": { "$ref": "#/entities/AdminMarker" },
+      "description": "Trusted admin allowlist markers."
+    }
+  }
+}

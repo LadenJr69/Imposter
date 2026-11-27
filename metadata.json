@@ -1,0 +1,6 @@
+{
+  "name": "Imposter",
+  "description": "Know the World. Discover the Imposter. A multiplayer social deduction word game based on Bangladesh and international general knowledge.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

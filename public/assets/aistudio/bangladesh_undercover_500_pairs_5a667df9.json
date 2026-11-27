@@ -1,0 +1,4023 @@
+{
+  "game": "Bangladesh + International Undercover",
+  "description": "500 word/category pairs. Normal players receive player_word; the undercover/imposter receives imposter_word.",
+  "total_pairs": 500,
+  "region_counts": {
+    "Bangladesh": 240,
+    "International": 260
+  },
+  "difficulty_counts": {
+    "Easy": 250,
+    "Medium": 200,
+    "Hard": 50
+  },
+  "fields": {
+    "player_word": "Secret word given to all normal players",
+    "imposter_word": "Broader category given to the imposter",
+    "topic": "Topic group used for category filtering",
+    "region": "Bangladesh or International",
+    "difficulty": "Suggested round difficulty"
+  },
+  "pairs": [
+    {
+      "id": "BDG-001",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Shakib Al Hasan",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-002",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Tamim Iqbal",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-003",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mashrafe Mortaza",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-004",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mushfiqur Rahim",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-005",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mahmudullah",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-006",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mustafizur Rahman",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-007",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Litton Das",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-008",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Taskin Ahmed",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-009",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mehidy Hasan Miraz",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-010",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Najmul Hossain Shanto",
+      "imposter_word": "Cricketer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-011",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Soumya Sarkar",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-012",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Rubel Hossain",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-013",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Mohammad Ashraful",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-014",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Habibul Bashar",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-015",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Khaled Mashud",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-016",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Abdur Razzak",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-017",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Aftab Ahmed",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-018",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Sabbir Rahman",
+      "imposter_word": "Cricketer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-019",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Jaker Ali",
+      "imposter_word": "Cricketer",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-020",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cricketers",
+      "player_word": "Tanzid Hasan",
+      "imposter_word": "Cricketer",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-021",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Dhaka",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-022",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Chattogram",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-023",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Sylhet",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-024",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Rajshahi",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-025",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Khulna",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-026",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Barishal",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-027",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Rangpur",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-028",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Mymensingh",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-029",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Cumilla",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-030",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Cox's Bazar",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-031",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Bogura",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-032",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Dinajpur",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-033",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Jashore",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-034",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Pabna",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-035",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Tangail",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-036",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Gazipur",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-037",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Narayanganj",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-038",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Feni",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-039",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Noakhali",
+      "imposter_word": "City",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-040",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Cities",
+      "player_word": "Bandarban",
+      "imposter_word": "City",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-041",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Padma",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-042",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Jamuna",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-043",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Meghna",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-044",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Buriganga",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-045",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Karnaphuli",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-046",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Teesta",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-047",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Surma",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-048",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Kushiyara",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-049",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Arial Khan",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-050",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Dharla",
+      "imposter_word": "River",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-051",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Atrai",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-052",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Rupsha",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-053",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Madhumati",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-054",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Gorai",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-055",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Dhaleshwari",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-056",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Shitalakshya",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-057",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Feni River",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-058",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Ichamati",
+      "imposter_word": "River",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-059",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Kirtankhola",
+      "imposter_word": "River",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-060",
+      "region": "Bangladesh",
+      "topic": "Rivers of Bangladesh",
+      "player_word": "Baleshwar",
+      "imposter_word": "River",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-061",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Kacchi Biryani",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-062",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Tehari",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-063",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Bhuna Khichuri",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-064",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Panta Bhat",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-065",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Morog Polao",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-066",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Beef Bhuna",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-067",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Kala Bhuna",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-068",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Fuchka",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-069",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Chotpoti",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-070",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Jhalmuri",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-071",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Haleem",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-072",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Bakarkhani",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-073",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Shutki Bhorta",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-074",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Begun Bhorta",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-075",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Aloo Bhorta",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-076",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Dal Puri",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-077",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Singara",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-078",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Paratha",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-079",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Piyaju",
+      "imposter_word": "Food",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-080",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Foods",
+      "player_word": "Mughlai Paratha",
+      "imposter_word": "Food",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-081",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Jackfruit",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-082",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Mango",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-083",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Litchi",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-084",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Guava",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-085",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Banana",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-086",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Pineapple",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-087",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Papaya",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-088",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Watermelon",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-089",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Coconut",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-090",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Jujube",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-091",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Black Plum",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-092",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Hog Plum",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-093",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Star Fruit",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-094",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Elephant Apple",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-095",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Wood Apple",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-096",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Tamarind",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-097",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Pomelo",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-098",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Lemon",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-099",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Sapodilla",
+      "imposter_word": "Fruit",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-100",
+      "region": "Bangladesh",
+      "topic": "Fruits Common in Bangladesh",
+      "player_word": "Olive",
+      "imposter_word": "Fruit",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-101",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Rui",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-102",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Katla",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-103",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Mrigal",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-104",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Pangas",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-105",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Tilapia",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-106",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Climbing Perch",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-107",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Stinging Catfish",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-108",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Walking Catfish",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-109",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Pabda",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-110",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Boal",
+      "imposter_word": "Fish",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-111",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Baim",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-112",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Mola",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-113",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Tengra",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-114",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Chital",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-115",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Snakehead Murrel",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-116",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Spotted Snakehead",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-117",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Puti",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-118",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Bata",
+      "imposter_word": "Fish",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-119",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Chapila",
+      "imposter_word": "Fish",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-120",
+      "region": "Bangladesh",
+      "topic": "Fish in Bangladesh",
+      "player_word": "Rupchanda",
+      "imposter_word": "Fish",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-121",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Ahsan Manzil",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-122",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Lalbagh Fort",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-123",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "National Martyrs' Memorial",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-124",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Shaheed Minar",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-125",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Jatiya Sangsad Bhaban",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-126",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Somapura Mahavihara",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-127",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Sixty Dome Mosque",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-128",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Kantajew Temple",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-129",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Mahasthangarh",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-130",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Mainamati",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-131",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Star Mosque",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-132",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Curzon Hall",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-133",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Armenian Church",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-134",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Sonargaon",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-135",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Panam City",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-136",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Paharpur",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-137",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Dhakeshwari Temple",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-138",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Baitul Mukarram",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-139",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Liberation War Museum",
+      "imposter_word": "Landmark",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-140",
+      "region": "Bangladesh",
+      "topic": "Bangladesh Landmarks",
+      "player_word": "Cox's Bazar Sea Beach",
+      "imposter_word": "Landmark",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-141",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Pohela Boishakh",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-142",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Ekushey February",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-143",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Nabanna Utsab",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-144",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Eid ul-Fitr",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-145",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Eid ul-Adha",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-146",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Durga Puja",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-147",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Buddha Purnima",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-148",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Christmas",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-149",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Pahela Falgun",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-150",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Mangal Shobhajatra",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-151",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Lalon Mela",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-152",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Baul Music",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-153",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Gaye Holud",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-154",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Pitha Utsab",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-155",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Jatra Pala",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-156",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Boishakhi Mela",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-157",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Borsha Mangal",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-158",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Shakrain Festival",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-159",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Rash Mela",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-160",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Festivals and Traditions",
+      "player_word": "Traditional Bengali Wedding",
+      "imposter_word": "Festival or Tradition",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-161",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Royal Bengal Tiger",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-162",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Asian Elephant",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-163",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Fishing Cat",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-164",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Spotted Deer",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-165",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Ganges River Dolphin",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-166",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Saltwater Crocodile",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-167",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Reticulated Python",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-168",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Bengal Monitor",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-169",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Rhesus Macaque",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-170",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Slow Loris",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-171",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Golden Jackal",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-172",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Clouded Leopard",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-173",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Leopard Cat",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-174",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Hog Badger",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-175",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Bengal Fox",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-176",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Wild Boar",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-177",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Smooth-coated Otter",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-178",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Olive Ridley Turtle",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-179",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Green Sea Turtle",
+      "imposter_word": "Animal",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-180",
+      "region": "Bangladesh",
+      "topic": "Wildlife of Bangladesh",
+      "player_word": "Irrawaddy Dolphin",
+      "imposter_word": "Animal",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-181",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Kazi Nazrul Islam",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-182",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Jibanananda Das",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-183",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Humayun Ahmed",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-184",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Muhammad Zafar Iqbal",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-185",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Selina Hossain",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-186",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Syed Shamsul Haq",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-187",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Shamsur Rahman",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-188",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Sufia Kamal",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-189",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Begum Rokeya",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-190",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Farrukh Ahmad",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-191",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Al Mahmud",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-192",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Jasimuddin",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-193",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Hasan Azizul Huq",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-194",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Akhtaruzzaman Elias",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-195",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Syed Mujtaba Ali",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-196",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Munier Chowdhury",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-197",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Rabeya Khatun",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-198",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Anisul Hoque",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-199",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Taslima Nasrin",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-200",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Writers and Poets",
+      "player_word": "Abu Ishaque",
+      "imposter_word": "Writer or Poet",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-201",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Jamdani Weaving",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-202",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Dhakai Muslin",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-203",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Nakshi Kantha",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-204",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Shital Pati",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-205",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Tangail Saree",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-206",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Rajshahi Silk",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-207",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Potchitra",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-208",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Clay Doll",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-209",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Terracotta Craft",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-210",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Brassware",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-211",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Bell Metal Craft",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-212",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Bamboo Basket",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-213",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Jute Craft",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-214",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Shola Craft",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-215",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Nokshi Pakha",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-216",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Wood Carving",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-217",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Cane Furniture",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-218",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Handloom Gamcha",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-219",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Rickshaw Painting",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-220",
+      "region": "Bangladesh",
+      "topic": "Bangladeshi Crafts and Textiles",
+      "player_word": "Alpana Art",
+      "imposter_word": "Traditional Craft",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-221",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Cycle Rickshaw",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-222",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "CNG Auto-rickshaw",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-223",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Cycle Van",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-224",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "River Launch",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-225",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Ferry",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-226",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Fishing Trawler",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-227",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Local Bus",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-228",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "BRTC Bus",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-229",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Intercity Train",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-230",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Metro Rail",
+      "imposter_word": "Transport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-231",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Paddle Boat",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-232",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Horse Cart",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-233",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Engine Boat",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-234",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Tempo",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-235",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Leguna",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-236",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Easy-bike",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-237",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Motorcycle",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-238",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Tractor",
+      "imposter_word": "Transport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-239",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Truck",
+      "imposter_word": "Transport",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-240",
+      "region": "Bangladesh",
+      "topic": "Transport in Bangladesh",
+      "player_word": "Bicycle",
+      "imposter_word": "Transport",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-241",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "United States",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-242",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Canada",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-243",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Mexico",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-244",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Brazil",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-245",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Argentina",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-246",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "United Kingdom",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-247",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "France",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-248",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Germany",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-249",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Italy",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-250",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Spain",
+      "imposter_word": "Country",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-251",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Portugal",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-252",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Japan",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-253",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "China",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-254",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "South Korea",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-255",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "India",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-256",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Pakistan",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-257",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Australia",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-258",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "New Zealand",
+      "imposter_word": "Country",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-259",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Egypt",
+      "imposter_word": "Country",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-260",
+      "region": "International",
+      "topic": "Countries Around the World",
+      "player_word": "Saudi Arabia",
+      "imposter_word": "Country",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-261",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "New York",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-262",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "London",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-263",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Paris",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-264",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Tokyo",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-265",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Dubai",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-266",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Rome",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-267",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Barcelona",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-268",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Seoul",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-269",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Beijing",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-270",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Singapore",
+      "imposter_word": "City",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-271",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Bangkok",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-272",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Istanbul",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-273",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Sydney",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-274",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Toronto",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-275",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Los Angeles",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-276",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Mumbai",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-277",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Delhi",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-278",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Kathmandu",
+      "imposter_word": "City",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-279",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Kuala Lumpur",
+      "imposter_word": "City",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-280",
+      "region": "International",
+      "topic": "Famous World Cities",
+      "player_word": "Cairo",
+      "imposter_word": "City",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-281",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Eiffel Tower",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-282",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Statue of Liberty",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-283",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Great Wall of China",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-284",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Taj Mahal",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-285",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Burj Khalifa",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-286",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Colosseum",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-287",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Big Ben",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-288",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Leaning Tower of Pisa",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-289",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Pyramids of Giza",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-290",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Machu Picchu",
+      "imposter_word": "Landmark",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-291",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Christ the Redeemer",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-292",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Sydney Opera House",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-293",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Mount Rushmore",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-294",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Petra",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-295",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Angkor Wat",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-296",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Mount Fuji",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-297",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Louvre Museum",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-298",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Stonehenge",
+      "imposter_word": "Landmark",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-299",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Niagara Falls",
+      "imposter_word": "Landmark",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-300",
+      "region": "International",
+      "topic": "World Landmarks",
+      "player_word": "Golden Gate Bridge",
+      "imposter_word": "Landmark",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-301",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Pizza",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-302",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Sushi",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-303",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Burger",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-304",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Tacos",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-305",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Pasta",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-306",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "French Fries",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-307",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Ramen",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-308",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Fried Chicken",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-309",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Hot Dog",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-310",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Croissant",
+      "imposter_word": "Food",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-311",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Paella",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-312",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Dim Sum",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-313",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Lasagna",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-314",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Doughnut",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-315",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Pancake",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-316",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Shawarma",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-317",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Kebab",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-318",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Ice Cream",
+      "imposter_word": "Food",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-319",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Cheesecake",
+      "imposter_word": "Food",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-320",
+      "region": "International",
+      "topic": "International Foods",
+      "player_word": "Burrito",
+      "imposter_word": "Food",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-321",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Apple",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-322",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Orange",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-323",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Grapes",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-324",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Strawberry",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-325",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Blueberry",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-326",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Kiwi",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-327",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Avocado",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-328",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Peach",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-329",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Pear",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-330",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Cherry",
+      "imposter_word": "Fruit",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-331",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Plum",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-332",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Pomegranate",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-333",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Cantaloupe",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-334",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Raspberry",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-335",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Blackberry",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-336",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Dragon Fruit",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-337",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Passion Fruit",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-338",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Apricot",
+      "imposter_word": "Fruit",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-339",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Fig",
+      "imposter_word": "Fruit",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-340",
+      "region": "International",
+      "topic": "Fruits Around the World",
+      "player_word": "Date",
+      "imposter_word": "Fruit",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-341",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Football",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-342",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Basketball",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-343",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Tennis",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-344",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Badminton",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-345",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Volleyball",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-346",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Rugby",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-347",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Golf",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-348",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Boxing",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-349",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Swimming",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-350",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Athletics",
+      "imposter_word": "Sport",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-351",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Table Tennis",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-352",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Baseball",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-353",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Field Hockey",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-354",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Formula One",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-355",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Wrestling",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-356",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Gymnastics",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-357",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Cycling",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-358",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Ice Hockey",
+      "imposter_word": "Sport",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-359",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Skiing",
+      "imposter_word": "Sport",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-360",
+      "region": "International",
+      "topic": "Popular Sports",
+      "player_word": "Martial Arts",
+      "imposter_word": "Sport",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-361",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Lionel Messi",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-362",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Cristiano Ronaldo",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-363",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Neymar Jr",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-364",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Kylian Mbappe",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-365",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Erling Haaland",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-366",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Mohamed Salah",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-367",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Harry Kane",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-368",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Kevin De Bruyne",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-369",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Luka Modric",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-370",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Robert Lewandowski",
+      "imposter_word": "Footballer",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-371",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Son Heung-min",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-372",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Vinicius Junior",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-373",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Jude Bellingham",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-374",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Karim Benzema",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-375",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Ronaldinho",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-376",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Pele",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-377",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Diego Maradona",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-378",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "David Beckham",
+      "imposter_word": "Footballer",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-379",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Zinedine Zidane",
+      "imposter_word": "Footballer",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-380",
+      "region": "International",
+      "topic": "International Footballers",
+      "player_word": "Sergio Ramos",
+      "imposter_word": "Footballer",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-381",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Smartphone",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-382",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Laptop",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-383",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Tablet",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-384",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Smartwatch",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-385",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Headphones",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-386",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Digital Camera",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-387",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Drone",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-388",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Television",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-389",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Gaming Console",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-390",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Wi-Fi Router",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-391",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Printer",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-392",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Microphone",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-393",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Projector",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-394",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Keyboard",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-395",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Computer Mouse",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-396",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Power Bank",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-397",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "E-reader",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-398",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "VR Headset",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-399",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "Bluetooth Speaker",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-400",
+      "region": "International",
+      "topic": "Technology and Gadgets",
+      "player_word": "USB Drive",
+      "imposter_word": "Gadget or Device",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-401",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Facebook",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-402",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Instagram",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-403",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "TikTok",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-404",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "YouTube",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-405",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "WhatsApp",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-406",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Messenger",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-407",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Snapchat",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-408",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "X",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-409",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Telegram",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-410",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Reddit",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-411",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Pinterest",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-412",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "LinkedIn",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-413",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Discord",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-414",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Spotify",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-415",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Netflix",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-416",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Gmail",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-417",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Google Maps",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-418",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Zoom",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-419",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "Canva",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-420",
+      "region": "International",
+      "topic": "Popular Apps and Platforms",
+      "player_word": "ChatGPT",
+      "imposter_word": "App or Online Platform",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-421",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Toyota Corolla",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-422",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Honda Civic",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-423",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Tesla Model 3",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-424",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Ford Mustang",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-425",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "BMW 3 Series",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-426",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Mercedes-Benz C-Class",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-427",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Audi A4",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-428",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Nissan Patrol",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-429",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Range Rover",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-430",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Hyundai Tucson",
+      "imposter_word": "Car Model",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-431",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Kia Sportage",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-432",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Ferrari 488",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-433",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Lamborghini Huracan",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-434",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Porsche 911",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-435",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Jeep Wrangler",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-436",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Suzuki Swift",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-437",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Honda Vezel",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-438",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Toyota Land Cruiser",
+      "imposter_word": "Car Model",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-439",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Mazda CX-5",
+      "imposter_word": "Car Model",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-440",
+      "region": "International",
+      "topic": "Famous Car Models",
+      "player_word": "Volkswagen Golf",
+      "imposter_word": "Car Model",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-441",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Titanic",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-442",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Avatar",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-443",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Inception",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-444",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Interstellar",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-445",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "The Lion King",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-446",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Frozen",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-447",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Jurassic Park",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-448",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Harry Potter and the Sorcerer's Stone",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-449",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "The Avengers",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-450",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Spider-Man: No Way Home",
+      "imposter_word": "Movie",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-451",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "The Dark Knight",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-452",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Finding Nemo",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-453",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Toy Story",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-454",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Home Alone",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-455",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Jaws",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-456",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "The Matrix",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-457",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Parasite",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-458",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Coco",
+      "imposter_word": "Movie",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-459",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "The Super Mario Bros. Movie",
+      "imposter_word": "Movie",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-460",
+      "region": "International",
+      "topic": "Popular Movies",
+      "player_word": "Mission: Impossible - Fallout",
+      "imposter_word": "Movie",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-461",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Harry Potter",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-462",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Sherlock Holmes",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-463",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Spider-Man",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-464",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Batman",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-465",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Superman",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-466",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Iron Man",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-467",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Elsa",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-468",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Mickey Mouse",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-469",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Pikachu",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-470",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Mario",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-471",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Doraemon",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-472",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Naruto Uzumaki",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-473",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Goku",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-474",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "SpongeBob SquarePants",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-475",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Shrek",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-476",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Wonder Woman",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-477",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Jack Sparrow",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-478",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Wednesday Addams",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-479",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Cinderella",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-480",
+      "region": "International",
+      "topic": "Famous Fictional Characters",
+      "player_word": "Bugs Bunny",
+      "imposter_word": "Fictional Character",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-481",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Lion",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-482",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Elephant",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-483",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Giraffe",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-484",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Zebra",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-485",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Giant Panda",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-486",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Kangaroo",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-487",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Koala",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-488",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Polar Bear",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-489",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Wolf",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-490",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Red Fox",
+      "imposter_word": "Animal",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "BDG-491",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Dolphin",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-492",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Great White Shark",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-493",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Penguin",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-494",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Gorilla",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-495",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Cheetah",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-496",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Leopard",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-497",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Hippopotamus",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-498",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Rhinoceros",
+      "imposter_word": "Animal",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "BDG-499",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Crocodile",
+      "imposter_word": "Animal",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "BDG-500",
+      "region": "International",
+      "topic": "Famous Animals",
+      "player_word": "Camel",
+      "imposter_word": "Animal",
+      "difficulty": "Hard"
+    }
+  ]
+}
